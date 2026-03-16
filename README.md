@@ -1,0 +1,1 @@
+# aabb-tree-py\n\nZero-dependency Python CLI.\n\n```bash\npython3 aabb_tree.py\n```\n
